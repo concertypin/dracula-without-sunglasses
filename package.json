@@ -1,0 +1,36 @@
+{
+  "name": "dracula-without-sunglasses",
+  "displayName": "Dracula without Sunglasses",
+  "description": "Dracula, but better comment readablity.",
+  "publisher": "concertypin",
+  "license": "MIT",
+  "author": "github:concertypin",
+  "pricing": "Free",
+  "version": "0.0.1",
+  "repository": "github:concertypin/dracula-without-sunglasses",
+  "engines": {
+    "vscode": "^1.107.0"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/concertypin"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dracula without Sunglasses",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula without Sunglasses-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "vsce package --pre-release"
+  },
+  "packageManager": "pnpm@10.17.1+sha512.17c560fca4867ae9473a3899ad84a88334914f379be46d455cbf92e5cf4b39d34985d452d2583baf19967fa76cb5c17bc9e245529d0b98745721aa7200ecaf7a",
+  "devDependencies": {
+    "@vscode/vsce": "^3.7.1"
+  }
+}
