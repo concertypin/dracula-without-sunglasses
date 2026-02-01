@@ -6,7 +6,7 @@
   "license": "MIT",
   "author": "github:concertypin",
   "pricing": "Free",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "repository": "github:concertypin/dracula-without-sunglasses",
   "engines": {
     "vscode": "^1.107.0"
@@ -27,10 +27,16 @@
     ]
   },
   "scripts": {
-    "build": "vsce package --pre-release"
+    "build:theme": "tsx scripts/build-theme.ts",
+    "build": "npm run build:theme && vsce package --pre-release",
+    "publish:marketplace": "vsce publish --pre-release",
+    "publish:openvsx": "ovsx publish --pre-release"
   },
   "packageManager": "pnpm@10.17.1+sha512.17c560fca4867ae9473a3899ad84a88334914f379be46d455cbf92e5cf4b39d34985d452d2583baf19967fa76cb5c17bc9e245529d0b98745721aa7200ecaf7a",
   "devDependencies": {
-    "@vscode/vsce": "^3.7.1"
+    "@vscode/vsce": "^3.7.1",
+    "jsonc-parser": "^3.3.1",
+    "ovsx": "^0.10.2",
+    "tsx": "^4.21.0"
   }
 }
